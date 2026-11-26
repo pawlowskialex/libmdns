@@ -1,6 +1,6 @@
 use crate::dns_parser::{self, Name, QueryClass, RRData};
 use multimap::MultiMap;
-use rand::{rng, Rng};
+use rand::{rng, RngExt};
 use std::collections::HashMap;
 use std::slice;
 use std::sync::{Arc, RwLock};
